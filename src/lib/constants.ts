@@ -15,7 +15,7 @@ export const SOCIAL_LINKS = {
 export const ABOUT = {
   images: [
     { emoji: '\uD83D\uDC68\u200D\uD83D\uDCBB', label: 'coding' },
-    { emoji: '\uD83C\uDDEF\uD83C\uDDF5', label: 'japan' },
+    { emoji: '\uD83C\uDF5C', label: 'ramen' },
     { emoji: '\uD83D\uDC31', label: 'cats' },
   ],
 };

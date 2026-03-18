@@ -90,7 +90,7 @@ export const translations: Record<Locale, Translations> = {
     about: {
       heading: 'About',
       paragraphs: [
-        'I\u2019m a Brazilian Software Engineer based in S\u00e3o Paulo, currently building healthcare systems at Sa\u00fade One Sistemas. I work across the full stack with C# .NET, SQL Server, and Angular \u2014 engineering solutions that handle large volumes of medical data reliably.',
+        'I\u2019m a Brazilian Software Engineer based in S\u00e3o Paulo, currently building healthcare systems at Sa\u00fade One Sistemas. I work across the full stack with C# .NET, SQL Server, and Angular \u2014 engineering solutions that handle large volumes of medical data reliably. My backend background also includes Java and Spring Boot, built through hands-on RESTful API development.',
         'Before pivoting into tech, I worked at Suzuki Motor Corporation in Japan, where I developed strong discipline and intercultural communication skills. That experience taught me resilience and how to thrive in high-standard environments.',
         'Outside of work, I enjoy cooking traditional Japanese dishes like gyudon, listening to alternative rock (My Chemical Romance and All Time Low are staples), and spending time with my two cats, Haze and Ravena.',
       ],
@@ -187,7 +187,7 @@ export const translations: Record<Locale, Translations> = {
     about: {
       heading: 'Sobre m\u00ed',
       paragraphs: [
-        'Soy un Ingeniero de Software brasile\u00f1o radicado en S\u00e3o Paulo, actualmente desarrollando sistemas de salud en Sa\u00fade One Sistemas. Trabajo en todo el stack con C# .NET, SQL Server y Angular \u2014 construyendo soluciones que manejan grandes vol\u00famenes de datos m\u00e9dicos de manera confiable.',
+        'Soy un Ingeniero de Software brasile\u00f1o radicado en S\u00e3o Paulo, actualmente desarrollando sistemas de salud en Sa\u00fade One Sistemas. Trabajo en todo el stack con C# .NET, SQL Server y Angular \u2014 construyendo soluciones que manejan grandes vol\u00famenes de datos m\u00e9dicos de manera confiable. Mi experiencia backend tambi\u00e9n incluye Java y Spring Boot, desarrollada a trav\u00e9s del desarrollo pr\u00e1ctico de APIs RESTful.',
         'Antes de dedicarme a la tecnolog\u00eda, trabaj\u00e9 en Suzuki Motor Corporation en Jap\u00f3n, donde desarroll\u00e9 una fuerte disciplina y habilidades de comunicaci\u00f3n intercultural. Esa experiencia me ense\u00f1\u00f3 resiliencia y c\u00f3mo prosperar en ambientes de alto est\u00e1ndar.',
         'Fuera del trabajo, disfruto cocinar platos japoneses tradicionales como gyudon, escuchar rock alternativo (My Chemical Romance y All Time Low son b\u00e1sicos), y pasar tiempo con mis dos gatos, Haze y Ravena.',
       ],
@@ -284,7 +284,7 @@ export const translations: Record<Locale, Translations> = {
     about: {
       heading: 'Sobre',
       paragraphs: [
-        'Sou um Engenheiro de Software brasileiro baseado em S\u00e3o Paulo, atualmente desenvolvendo sistemas de sa\u00fade na Sa\u00fade One Sistemas. Trabalho em todo o stack com C# .NET, SQL Server e Angular \u2014 construindo solu\u00e7\u00f5es que lidam com grandes volumes de dados m\u00e9dicos de forma confi\u00e1vel.',
+        'Sou um Engenheiro de Software brasileiro baseado em S\u00e3o Paulo, atualmente desenvolvendo sistemas de sa\u00fade na Sa\u00fade One Sistemas. Trabalho em todo o stack com C# .NET, SQL Server e Angular \u2014 construindo solu\u00e7\u00f5es que lidam com grandes volumes de dados m\u00e9dicos de forma confi\u00e1vel. Minha base de backend tamb\u00e9m inclui Java e Spring Boot, desenvolvida atrav\u00e9s de experi\u00eancia pr\u00e1tica com desenvolvimento de APIs RESTful.',
         'Antes de migrar para tecnologia, trabalhei na Suzuki Motor Corporation no Jap\u00e3o, onde desenvolvi forte disciplina e habilidades de comunica\u00e7\u00e3o intercultural. Essa experi\u00eancia me ensinou resili\u00eancia e como prosperar em ambientes de alto padr\u00e3o.',
         'Fora do trabalho, gosto de cozinhar pratos japoneses tradicionais como gyudon, ouvir rock alternativo (My Chemical Romance e All Time Low s\u00e3o essenciais), e passar tempo com meus dois gatos, Haze e Ravena.',
       ],
@@ -381,7 +381,7 @@ export const translations: Record<Locale, Translations> = {
     about: {
       heading: '\u7D4C\u6B74',
       paragraphs: [
-        '\u30B5\u30F3\u30D1\u30A6\u30ED\u5728\u4F4F\u306E\u30D6\u30E9\u30B8\u30EB\u4EBA\u30BD\u30D5\u30C8\u30A6\u30A7\u30A2\u30A8\u30F3\u30B8\u30CB\u30A2\u3067\u3059\u3002\u73FE\u5728\u3001Sa\u00fade One Sistemas\u3067\u30D8\u30EB\u30B9\u30B1\u30A2\u30B7\u30B9\u30C6\u30E0\u3092\u958B\u767A\u3057\u3066\u3044\u307E\u3059\u3002C# .NET\u3001SQL Server\u3001Angular\u3092\u4F7F\u3063\u3066\u30D5\u30EB\u30B9\u30BF\u30C3\u30AF\u3067\u4ED5\u4E8B\u3092\u3057\u3001\u5927\u91CF\u306E\u533B\u7642\u30C7\u30FC\u30BF\u3092\u78BA\u5B9F\u306B\u51E6\u7406\u3059\u308B\u30BD\u30EA\u30E5\u30FC\u30B7\u30E7\u30F3\u3092\u69CB\u7BC9\u3057\u3066\u3044\u307E\u3059\u3002',
+        '\u30B5\u30F3\u30D1\u30A6\u30ED\u5728\u4F4F\u306E\u30D6\u30E9\u30B8\u30EB\u4EBA\u30BD\u30D5\u30C8\u30A6\u30A7\u30A2\u30A8\u30F3\u30B8\u30CB\u30A2\u3067\u3059\u3002\u73FE\u5728\u3001Sa\u00fade One Sistemas\u3067\u30D8\u30EB\u30B9\u30B1\u30A2\u30B7\u30B9\u30C6\u30E0\u3092\u958B\u767A\u3057\u3066\u3044\u307E\u3059\u3002C# .NET\u3001SQL Server\u3001Angular\u3092\u4F7F\u3063\u3066\u30D5\u30EB\u30B9\u30BF\u30C3\u30AF\u3067\u4ED5\u4E8B\u3092\u3057\u3001\u5927\u91CF\u306E\u533B\u7642\u30C7\u30FC\u30BF\u3092\u78BA\u5B9F\u306B\u51E6\u7406\u3059\u308B\u30BD\u30EA\u30E5\u30FC\u30B7\u30E7\u30F3\u3092\u69CB\u7BC9\u3057\u3066\u3044\u307E\u3059\u3002\u307E\u305F\u3001RESTful API\u958B\u767A\u306E\u5B9F\u52D9\u7D4C\u9A13\u3092\u901A\u3058\u3066\u3001Java\u3068Spring Boot\u306E\u30D0\u30C3\u30AF\u30A8\u30F3\u30C9\u30B9\u30AD\u30EB\u3082\u8EAB\u306B\u3064\u3051\u3066\u3044\u307E\u3059\u3002',
         '\u30C6\u30AF\u30CE\u30ED\u30B8\u30FC\u696D\u754C\u306B\u8EE2\u8EAB\u3059\u308B\u524D\u306F\u3001\u65E5\u672C\u306E\u30B9\u30BA\u30AD\u81EA\u52D5\u8ECA\u3067\u50CD\u3044\u3066\u3044\u307E\u3057\u305F\u3002\u305D\u3053\u3067\u5F37\u3044\u898F\u5F8B\u3068\u7570\u6587\u5316\u30B3\u30DF\u30E5\u30CB\u30B1\u30FC\u30B7\u30E7\u30F3\u30B9\u30AD\u30EB\u3092\u8EAB\u306B\u3064\u3051\u307E\u3057\u305F\u3002\u305D\u306E\u7D4C\u9A13\u304B\u3089\u30EC\u30B8\u30EA\u30A8\u30F3\u30B9\u3068\u9AD8\u3044\u57FA\u6E96\u306E\u74B0\u5883\u3067\u6D3B\u8E8D\u3059\u308B\u65B9\u6CD5\u3092\u5B66\u3073\u307E\u3057\u305F\u3002',
         '\u4ED5\u4E8B\u4EE5\u5916\u3067\u306F\u3001\u725B\u4E3C\u306A\u3069\u306E\u65E5\u672C\u306E\u4F1D\u7D71\u7684\u306A\u6599\u7406\u3092\u4F5C\u308B\u3053\u3068\u3001\u30AA\u30EB\u30BF\u30CA\u30C6\u30A3\u30D6\u30ED\u30C3\u30AF\uFF08My Chemical Romance\u3084All Time Low\uFF09\u3092\u807D\u304F\u3053\u3068\u3001\u305D\u3057\u3066\u4E8C\u5339\u306E\u732B\u3001Haze\u3068Ravena\u3068\u904E\u3054\u3059\u3053\u3068\u3092\u697D\u3057\u3093\u3067\u3044\u307E\u3059\u3002',
       ],
